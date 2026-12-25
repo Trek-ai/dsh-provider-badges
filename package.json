@@ -1,0 +1,53 @@
+{
+  "name": "dsh-provider-badges",
+  "version": "0.1.0",
+  "description": "Displays each provider group heading in the DSH model picker as a black pill.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Trek-ai",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "assets",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "dsh",
+    "model-picker",
+    "ui"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Trek-ai/dsh-provider-badges.git"
+  },
+  "homepage": "https://github.com/Trek-ai/dsh-provider-badges#readme",
+  "bugs": {
+    "url": "https://github.com/Trek-ai/dsh-provider-badges/issues"
+  },
+  "engines": {
+    "node": ">=20",
+    "dsh": ">=0.2.0-rc.2 <0.5.0-0"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": []
+    }
+  }
+}
